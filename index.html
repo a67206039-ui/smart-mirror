@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barcha ilovalar</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <div id="loginPage">
+        <div class="container">
+            <div class="card" style="margin: 0 auto; max-width: 500px;">
+                <h1>🪞 SMART MIRROR</h1>
+                <video id="video" width="400" height="300" autoplay muted playsinline></video>
+                <h2 id="status">Kameraga qarang...</h2>
+                <button onclick="registerFace()">Yuzimni saqlash</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="dashboard">
+        <div class="container">
+            <div class="card">
+                <h2>Kalkulyator</h2>
+                <input type="number" id="son1" placeholder="1-son">
+                <input type="number" id="son2" placeholder="2-son">
+                <div class="buttons">
+                    <button onclick="hisobla('+')">+</button>
+                    <button onclick="hisobla('-')">-</button>
+                    <button onclick="hisobla('*')">*</button>
+                    <button onclick="hisobla('/')">/</button>
+                </div>
+                <h3 id="natija">Natija: 0</h3>
+            </div>
+
+            <div class="card">
+                <h2>To-Do List</h2>
+                <input type="text" id="task" placeholder="Vazifa yozing">
+                <button class="full-btn" onclick="addTask()">Qo'shish</button>
+                <ul id="tasks"></ul>
+            </div>
+
+            <div class="card">
+                <h2>Soat</h2>
+                <h1 id="clock"></h1>
+            </div>
+
+            <div class="card">
+                <h2>Valyuta konvertori</h2>
+                <input type="number" id="usd" placeholder="Dollar">
+                <button class="full-btn" onclick="convert()">Hisobla</button>
+                <h3 id="money"></h3>
+            </div>
+
+            <div class="card">
+                <h2>Ob-havo</h2>
+                <input type="text" id="city" placeholder="Shahar nomi">
+                <button onclick="getWeather()">Ob-havoni ko'rish</button>
+                <button onclick="getLocationWeather()">📍 Mening joylashuvim</button>
+                <div id="weather"></div>
+                <h3>5 kunlik prognoz</h3>
+                <div id="forecast"></div>
+            </div>
+
+            <div class="card">
+                <h2>🎤 Jarvis</h2>
+                <button onclick="startJarvis()">Jarvisni ishga tushirish</button>
+                <p id="jarvisText">Buyruqni kutyapman...</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

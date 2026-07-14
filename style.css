@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.full-btn {
+    width: 100%;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#clock {
+    text-align: center;
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+ul {
+    margin-top: 20px;
+}
+
+li {
+    list-style: none;
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#weather img {
+    width: 80px;
+}
+
+#forecast {
+    margin-top: 25px;
+}
+
+.day {
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Dashboard va Login sahifalari uchun alohida boshqaruv */
+#dashboard {
+    display: none; /* Dastlab yashirin turadi */
+    width: 100%;
+}
+
+#loginPage {
+    text-align: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+#video {
+    border-radius: 20px;
+    width: 400px;
+    max-width: 100%;
+    background: #000;
+}
